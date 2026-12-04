@@ -1,0 +1,135 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Advent",
+        "description": "Nastav, které sluneční události určují zapnutí a vypnutí adventního osvětlení a o kolik minut se mají posunout.",
+        "data": {
+          "evening_event": "Večerní událost (zapnutí)",
+          "morning_event": "Ranní událost (vypnutí)",
+          "on_offset": "Posun zapnutí (min)",
+          "off_offset": "Posun vypnutí (min)",
+          "extension_mode": "Prodloužení adventu",
+          "extension_days": "Prodloužení adventu (dny)"
+        },
+        "data_description": {
+          "on_offset": "Kladné číslo = později, záporné = dříve.",
+          "off_offset": "Kladné číslo = později, záporné = dříve.",
+          "extension_mode": "Předvolba prodloužení adventu po 24. 12.",
+          "extension_days": "Používá se při volbě „Vlastní“."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Integrace Advent je už nastavena."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Advent – nastavení",
+        "data": {
+          "evening_event": "Večerní událost (zapnutí)",
+          "morning_event": "Ranní událost (vypnutí)",
+          "on_offset": "Posun zapnutí (min)",
+          "off_offset": "Posun vypnutí (min)",
+          "extension_mode": "Prodloužení adventu",
+          "extension_days": "Prodloužení adventu (dny)"
+        },
+        "data_description": {
+          "on_offset": "Kladné číslo = později, záporné = dříve.",
+          "off_offset": "Kladné číslo = později, záporné = dříve.",
+          "extension_mode": "Předvolba prodloužení adventu po 24. 12.",
+          "extension_days": "Používá se při volbě „Vlastní“."
+        }
+      }
+    }
+  },
+  "selector": {
+    "evening_event": {
+      "options": {
+        "dusk": "Soumrak (občanský)",
+        "sunset": "Západ slunce"
+      }
+    },
+    "morning_event": {
+      "options": {
+        "dawn": "Rozbřesk (občanský úsvit)",
+        "sunrise": "Východ slunce"
+      }
+    },
+    "extension_mode": {
+      "options": {
+        "none": "Bez prodloužení",
+        "three_kings": "Do Tří králů (6. 1.)",
+        "custom": "Vlastní (dny)"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "advent_active": {
+        "name": "Adventní čas"
+      },
+      "lighting": {
+        "name": "Adventní osvětlení"
+      }
+    },
+    "sensor": {
+      "dusk": {
+        "name": "Soumrak"
+      },
+      "dawn": {
+        "name": "Rozbřesk"
+      },
+      "candles": {
+        "name": "Počet svíček"
+      },
+      "next_candle": {
+        "name": "Čas do zapálení další svíčky"
+      },
+      "time_to_start": {
+        "name": "Čas do začátku adventu"
+      },
+      "time_to_end": {
+        "name": "Čas do konce adventu"
+      },
+      "start_date": {
+        "name": "Datum začátku adventu"
+      },
+      "end_date": {
+        "name": "Datum konce adventu"
+      },
+      "light_on": {
+        "name": "Další zapnutí osvětlení"
+      },
+      "light_off": {
+        "name": "Další vypnutí osvětlení"
+      },
+      "extension": {
+        "name": "Prodloužení adventu"
+      }
+    },
+    "number": {
+      "on_offset": {
+        "name": "Posun zapnutí osvětlení"
+      },
+      "off_offset": {
+        "name": "Posun vypnutí osvětlení"
+      },
+      "extension_days": {
+        "name": "Prodloužení – dny"
+      }
+    },
+    "select": {
+      "extension_mode": {
+        "name": "Prodloužení – předvolba",
+        "state": {
+          "none": "Bez prodloužení",
+          "three_kings": "Do Tří králů (6. 1.)",
+          "custom": "Vlastní (dny)"
+        }
+      }
+    }
+  }
+}

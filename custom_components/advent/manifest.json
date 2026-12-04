@@ -1,0 +1,16 @@
+{
+  "domain": "advent",
+  "name": "Advent",
+  "codeowners": [
+    "@JS-CODE-LAB"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/JS-CODE-LAB/advent",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/JS-CODE-LAB/advent/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.2"
+}

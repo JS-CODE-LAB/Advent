@@ -1,0 +1,135 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Advent",
+        "description": "Choose which sun events switch the Advent lighting on and off and how many minutes to shift them.",
+        "data": {
+          "evening_event": "Evening event (switch on)",
+          "morning_event": "Morning event (switch off)",
+          "on_offset": "Switch-on offset (min)",
+          "off_offset": "Switch-off offset (min)",
+          "extension_mode": "Advent extension",
+          "extension_days": "Advent extension (days)"
+        },
+        "data_description": {
+          "on_offset": "Positive = later, negative = earlier.",
+          "off_offset": "Positive = later, negative = earlier.",
+          "extension_mode": "Preset for extending Advent after Dec 24.",
+          "extension_days": "Used when 'Custom' is selected."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Advent is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Advent options",
+        "data": {
+          "evening_event": "Evening event (switch on)",
+          "morning_event": "Morning event (switch off)",
+          "on_offset": "Switch-on offset (min)",
+          "off_offset": "Switch-off offset (min)",
+          "extension_mode": "Advent extension",
+          "extension_days": "Advent extension (days)"
+        },
+        "data_description": {
+          "on_offset": "Positive = later, negative = earlier.",
+          "off_offset": "Positive = later, negative = earlier.",
+          "extension_mode": "Preset for extending Advent after Dec 24.",
+          "extension_days": "Used when 'Custom' is selected."
+        }
+      }
+    }
+  },
+  "selector": {
+    "evening_event": {
+      "options": {
+        "dusk": "Dusk (civil)",
+        "sunset": "Sunset"
+      }
+    },
+    "morning_event": {
+      "options": {
+        "dawn": "Dawn (civil)",
+        "sunrise": "Sunrise"
+      }
+    },
+    "extension_mode": {
+      "options": {
+        "none": "No extension",
+        "three_kings": "Until Three Kings (Jan 6)",
+        "custom": "Custom (days)"
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "advent_active": {
+        "name": "Advent period"
+      },
+      "lighting": {
+        "name": "Advent lighting"
+      }
+    },
+    "sensor": {
+      "dusk": {
+        "name": "Dusk"
+      },
+      "dawn": {
+        "name": "Dawn"
+      },
+      "candles": {
+        "name": "Candles"
+      },
+      "next_candle": {
+        "name": "Time to next candle"
+      },
+      "time_to_start": {
+        "name": "Time to Advent start"
+      },
+      "time_to_end": {
+        "name": "Time to Advent end"
+      },
+      "start_date": {
+        "name": "Advent start date"
+      },
+      "end_date": {
+        "name": "Advent end date"
+      },
+      "light_on": {
+        "name": "Next lighting on"
+      },
+      "light_off": {
+        "name": "Next lighting off"
+      },
+      "extension": {
+        "name": "Advent extension"
+      }
+    },
+    "number": {
+      "on_offset": {
+        "name": "Lighting on offset"
+      },
+      "off_offset": {
+        "name": "Lighting off offset"
+      },
+      "extension_days": {
+        "name": "Extension days"
+      }
+    },
+    "select": {
+      "extension_mode": {
+        "name": "Extension preset",
+        "state": {
+          "none": "No extension",
+          "three_kings": "Until Three Kings (Jan 6)",
+          "custom": "Custom (days)"
+        }
+      }
+    }
+  }
+}
